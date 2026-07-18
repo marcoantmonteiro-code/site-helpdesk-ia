@@ -1,0 +1,95 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(180deg, #e9ecef 0%, #f8f9fa 100%);
+    color: #212529;
+}
+
+.navbar {
+    background: linear-gradient(90deg, #2b3035, #495057);
+}
+
+.navbar-brand,
+.nav-link {
+    color: #f8f9fa !important;
+}
+
+.nav-link:hover {
+    color: #ced4da !important;
+}
+
+.hero-section {
+    background: linear-gradient(135deg, rgba(43,48,53,0.95), rgba(108,117,125,0.90));
+    color: white;
+    padding: 90px 0;
+}
+
+.hero-image,
+.content-image {
+    border-radius: 18px;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.18);
+}
+
+.badge-tech {
+    background-color: #adb5bd;
+    color: #212529;
+    font-size: 0.9rem;
+    padding: 10px 14px;
+    border-radius: 30px;
+}
+
+.btn-tech {
+    background-color: #495057;
+    color: #ffffff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 10px;
+}
+
+.btn-tech:hover {
+    background-color: #343a40;
+    color: #ffffff;
+}
+
+.section-block {
+    padding: 70px 0;
+}
+
+.section-alt {
+    background-color: #dee2e6;
+}
+
+.info-card {
+    border: none;
+    border-radius: 16px;
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.08);
+    background-color: #ffffff;
+}
+
+.info-card .card-body {
+    padding: 28px;
+}
+
+.footer-section {
+    background: #2b3035;
+    color: #f8f9fa;
+    padding: 40px 0;
+}
+
+.footer-link {
+    color: #ced4da;
+    text-decoration: none;
+}
+
+.footer-link:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+h1, h2, h3, h4 {
+    font-weight: 700;
+}
+
+p {
+    line-height: 1.7;
+}
+
